@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "48712960ae2acdd1abeebf10d476de950e570b79",
+    "author": "Nathan Constantine-Cooke <nathan.constantine-cooke@ed.ac.uk>",
+    "time": "2026-10-08T16:27:15Z",
+    "files": 3,
+    "merge": false,
+    "message": "Update Rust deps\n"
+  },
+  "repo": "https://github.com/ropensci/datefixR",
+  "pkg": "datefixR",
+  "time": "2026-12-07T14:17:51Z"
+}
